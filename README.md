@@ -95,7 +95,7 @@ Password: mysecretpassword123
 
 The script uses the Least Significant Bit (LSB) steganography method. For each byte of the message (and the password hash + message length), it modifies the last bit of the red color component of a pixel in the image. Since changing the LSB causes a negligible change in color, the alteration is imperceptible to the human eye.
 
-The message length (32 bits) and the SHA256 hash of the password are embedded first, allowing the tool to know how many bits to read and to verify the password before revealing the message.
+UTF-8 text is stored in the image. The message length (32 bits) and the SHA256 hash of the password are embedded first, allowing the tool to know how many bits to read and to verify the password before revealing the message.
 
 ## Screenshot
 
